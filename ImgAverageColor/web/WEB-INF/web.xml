@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<web-app version="3.1" xmlns="http://xmlns.jcp.org/xml/ns/javaee" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://xmlns.jcp.org/xml/ns/javaee http://xmlns.jcp.org/xml/ns/javaee/web-app_3_1.xsd">
+    
+    <servlet>
+        <servlet-name>ImgAve</servlet-name>
+        <servlet-class>Servlets.ImgAve</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>ImgAve</servlet-name>
+        <url-pattern>/ImgAve</url-pattern>
+    </servlet-mapping>
+    
+    <servlet>
+        <servlet-name>AlbumAve</servlet-name>
+        <servlet-class>Servlets.AlbumAve</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>AlbumAve</servlet-name>
+        <url-pattern>/AlbumAve</url-pattern>
+    </servlet-mapping>
+    
+    <!--Character Counting Servlet-->
+    <servlet>
+        <servlet-name>PixelCounter</servlet-name>
+        <servlet-class>Servlets.PixelCounter</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>PixelCounter</servlet-name>
+        <url-pattern>/PixelCounter</url-pattern>
+    </servlet-mapping>
+</web-app>
